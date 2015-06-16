@@ -1,1 +1,1 @@
-[http://imgur.com/Z3gFkyy](http://imgur.com/Z3gFkyy)
+[RstudioScreenshot](http://imgur.com/Z3gFkyy)
