@@ -1,1 +1,1 @@
-![RstudioScreenshot](http://imgur.com/Z3gFkyy)Welcome to the datasciencecoursera wiki!
+[http://imgur.com/Z3gFkyy](http://imgur.com/Z3gFkyy)
